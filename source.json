@@ -18,10 +18,20 @@
       "subtitle": "yt-dlp, on your iPhone.",
       "localizedDescription": "The real yt-dlp running on your phone, with FFmpeg built in and a native interface. Pick a preset or any exact video and audio stream (AV1 with Opus, H.264 with AAC, anything yt-dlp finds), choose the container, trim a section, embed cover art and metadata, and save to the Files app.\n\nyt-dlp updates itself from its official GitHub releases, and every update is checked against yt-dlp's release signature before it's used. No accounts, no ads, no tracking.",
       "iconURL": "https://ratterau.github.io/apps/icons/alembic.png",
-      "tintColor": "BF5AF2",
+      "tintColor": "0B57D0",
       "category": "utilities",
       "screenshots": [],
       "versions": [
+        {
+          "version": "1.1",
+          "buildVersion": "2",
+          "date": "2026-12-16T01:08:14Z",
+          "localizedDescription": "A new look, a new icon, and a Download page that holds up at large text sizes.\n• A calmer design in Light and Dark, with a new icon\n• Finished downloads show their size, and failed ones say why in plain English\n• Convert MKV or WebM to MP4 straight from the player, where the codecs allow it\n• An empty Library now takes you straight to downloading\n• The Download bar fades into the page instead of sitting on a solid block\n• Largest text sizes: rows and buttons stack, and menu values are no longer cut off\n• Cover art shows as off for WebM and WAV, which can't hold it\n\nInstall: in LiveContainer, add the source at https://ratterau.github.io/apps/ or use Install from URL with this release's Alembic.ipa. Needs iOS 26 or newer. Already installed? Update from the source.",
+          "downloadURL": "https://github.com/RatterAU/Alembic/releases/download/v1.1/Alembic.ipa",
+          "size": 17337803,
+          "sha256": "9629f29f78a3cc3bf2b2456b030198ca4bc2b1404dabcd3624b9ffba9b972111",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.0",
           "buildVersion": "1",
@@ -39,11 +49,11 @@
           "NSPhotoLibraryAddUsageDescription": "Alembic saves videos you choose to your photo library."
         }
       },
-      "version": "1.0",
-      "versionDate": "2026-11-15T07:34:15Z",
-      "versionDescription": "yt-dlp and FFmpeg as an iPhone app. Paste a link, pick exactly what you want, and it's saved on your phone.\n• Any site yt-dlp supports, with quality, codec, container and exact-stream choices\n• Audio only: M4A, MP3, Opus, FLAC or WAV\n• Clips by time or chapter, playlists and channels, up to five downloads at once\n• Cover art, metadata, chapters and subtitles written into the file\n• SponsorBlock cuts out sponsors with no re-encoding and the audio still in sync\n• A library with Apple's player, Save to Photos, and lossless MKV/WebM to MP4\n• yt-dlp updates itself, only from signature-checked official releases\n\nInstall: in LiveContainer, add the source at https://ratterau.github.io/apps/ or use Install from URL with this release's Alembic.ipa. Needs iOS 26 or newer.",
-      "downloadURL": "https://github.com/RatterAU/Alembic/releases/download/v1.0/Alembic.ipa",
-      "size": 18488770
+      "version": "1.1",
+      "versionDate": "2026-12-16T01:08:14Z",
+      "versionDescription": "A new look, a new icon, and a Download page that holds up at large text sizes.\n• A calmer design in Light and Dark, with a new icon\n• Finished downloads show their size, and failed ones say why in plain English\n• Convert MKV or WebM to MP4 straight from the player, where the codecs allow it\n• An empty Library now takes you straight to downloading\n• The Download bar fades into the page instead of sitting on a solid block\n• Largest text sizes: rows and buttons stack, and menu values are no longer cut off\n• Cover art shows as off for WebM and WAV, which can't hold it\n\nInstall: in LiveContainer, add the source at https://ratterau.github.io/apps/ or use Install from URL with this release's Alembic.ipa. Needs iOS 26 or newer. Already installed? Update from the source.",
+      "downloadURL": "https://github.com/RatterAU/Alembic/releases/download/v1.1/Alembic.ipa",
+      "size": 17337803
     }
   ],
   "news": []
