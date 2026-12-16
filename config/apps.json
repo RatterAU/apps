@@ -17,7 +17,7 @@
       "subtitle": "yt-dlp, on your iPhone.",
       "description": "The real yt-dlp running on your phone, with FFmpeg built in and a native interface. Pick a preset or any exact video and audio stream (AV1 with Opus, H.264 with AAC, anything yt-dlp finds), choose the container, trim a section, embed cover art and metadata, and save to the Files app.\n\nyt-dlp updates itself from its official GitHub releases, and every update is checked against yt-dlp's release signature before it's used. No accounts, no ads, no tracking.",
       "icon": "icons/alembic.png",
-      "tintColor": "BF5AF2",
+      "tintColor": "0B57D0",
       "category": "utilities",
       "screenshots": []
     }
